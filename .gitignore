@@ -1,0 +1,25 @@
+# Build output
+dist/
+bin/
+obj/
+
+# Local certs / generated files
+*.pem
+*-key.pem
+setup-*.sh
+delete-*.sh
+scan-nginx-domains.sh
+
+# Logs
+*.log
+
+# PowerShell temp/session files
+*.tmp
+*.bak
+
+# Windows noise
+Thumbs.db
+Desktop.ini
+
+# VS Code local settings, optional
+.vscode/
